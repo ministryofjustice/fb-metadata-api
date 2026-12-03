@@ -12,6 +12,7 @@ ruby file: '.ruby-version'
 gem 'metadata_presenter', '3.4.31'
 
 gem 'bootsnap', '>= 1.4.2', require: false
+gem 'bullet'
 gem 'fb-jwt-auth', '~> 0.10.0'
 gem 'kaminari'
 gem 'pg', '>= 0.18', '< 2.0'
