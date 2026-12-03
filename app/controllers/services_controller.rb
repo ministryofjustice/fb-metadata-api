@@ -11,11 +11,14 @@ class ServicesController < MetadataController
   end
 
   def published_metadata
-    service_ids = params[:services].keys
-    all_services = Service.includes(:items, :metadata).where(id: service_ids)
-    services = all_services.page(page).per(per_page)
+    all_service_ids = params[:services].keys
+    paginated_service_ids = Kaminari.paginate_array(all_service_ids).page(page).per(per_page)
+    services = Service.includes(:items).where(id: paginated_service_ids)
 
-    render json: DetailedServicesSerializer.new(services, total_services: all_services.count, params: params).attributes
+    Rails.logger.info "ALL SERVICE_IDS: #{all_service_ids}"
+    Rails.logger.info "PAGINATED SERVICE IDS: #{paginated_service_ids}"
+
+    render json: DetailedServicesSerializer.new(services, total_services: all_service_ids.count, params: params).attributes
   end
 
   def create
