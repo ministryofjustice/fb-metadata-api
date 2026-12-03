@@ -51,7 +51,7 @@ RSpec.describe 'POST /services/published_metadata' do
         expect(response_body['total_services']).to be(1)
       end
 
-      it 'returns the number of services in the per page param' do
+      it 'returns the number of services requested in the payload' do
         expect(response_body['services']).to match_array(
           [
             {
@@ -87,7 +87,7 @@ RSpec.describe 'POST /services/published_metadata' do
         expect(response_body['total_services']).to be(3)
       end
 
-      it 'returns the number of services in the per page param' do
+      it 'returns the number of services requested in the payload' do
         expect(response_body['services']).to match_array(
           [
             {
@@ -135,7 +135,7 @@ RSpec.describe 'POST /services/published_metadata' do
         expect(response_body['total_services']).to be(0)
       end
 
-      it 'returns the number of services in the per page param' do
+      it 'returns the number of services requested in the payload' do
         expect(response_body['services']).to match_array([])
       end
     end
