@@ -9,7 +9,7 @@ ruby file: '.ruby-version'
 #     github: 'ministryofjustice/fb-metadata-presenter',
 #     branch: 'bump-json-schema'
 # gem 'metadata_presenter', path: '../fb-metadata-presenter'
-gem 'metadata_presenter', '3.4.31'
+gem 'metadata_presenter', '3.4.32'
 
 gem 'bootsnap', '>= 1.4.2', require: false
 gem 'bullet'
