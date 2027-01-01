@@ -9,7 +9,7 @@ ruby file: '.ruby-version'
 #     github: 'ministryofjustice/fb-metadata-presenter',
 #     branch: 'bump-json-schema'
 # gem 'metadata_presenter', path: '../fb-metadata-presenter'
-gem 'metadata_presenter', '3.4.31'
+gem 'metadata_presenter', '3.4.32'
 
 gem 'bootsnap', '>= 1.4.2', require: false
 gem 'bullet'
@@ -17,7 +17,7 @@ gem 'fb-jwt-auth', '~> 0.10.0'
 gem 'kaminari'
 gem 'pg', '>= 0.18', '< 2.0'
 gem 'prometheus-client', '~> 4.2.1'
-gem 'puma', '~> 7.2'
+gem 'puma', '~> 7.2', '>= 7.2.5'
 gem 'rack', '~> 3.2.6'
 gem 'rails', '~> 8.1.4.1'
 gem 'sentry-rails', '~> 6.0'
